@@ -1,0 +1,11 @@
+# FFUF Report
+
+  Command line : `ffuf -u http://10.129.95.241/FUZZ -w /usr/share/seclists/Discovery/Web-Content/raft-medium-directories.txt -H Host: 10.129.95.241 -ac -v -o ffuf-dir-enum.txt -of md`
+  Time: 2026-06-13T14:31:15Z
+
+  | FUZZ | URL | Redirectlocation | Position | Status Code | Content Length | Content Words | Content Lines | Content Type | Duration | ResultFile | ScraperData | Ffufhash
+  | :- | :-- | :--------------- | :---- | :------- | :---------- | :------------- | :------------ | :--------- | :----------- | :------------ | :-------- |
+  | images | http://10.129.95.241/images | http://10.129.95.241/images/ | 2 | 301 | 151 | 9 | 2 | text/html; charset=UTF-8 | 88.380802ms |  |  | c3d9d2
+  | Images | http://10.129.95.241/Images | http://10.129.95.241/Images/ | 189 | 301 | 151 | 9 | 2 | text/html; charset=UTF-8 | 46.018144ms |  |  | c3d9dbd
+  | IMAGES | http://10.129.95.241/IMAGES | http://10.129.95.241/IMAGES/ | 1705 | 301 | 151 | 9 | 2 | text/html; charset=UTF-8 | 46.810561ms |  |  | c3d9d6a9
+  

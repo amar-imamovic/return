@@ -1,0 +1,215 @@
+# Nmap 7.99 scan initiated Sat Jun 13 14:29:06 2026 as: /usr/lib/nmap/nmap -sU -sV -sC --top-ports 1000 -oN nmap-udp-scan.txt 10.129.95.241
+Nmap scan report for 10.129.95.241
+Host is up (0.043s latency).
+Not shown: 973 closed udp ports (port-unreach)
+PORT      STATE         SERVICE      VERSION
+53/udp    open          domain       Simple DNS Plus (generic dns response: SERVFAIL)
+88/udp    open          kerberos-sec Microsoft Windows Kerberos (server time: 2026-06-13 14:55:13Z)
+123/udp   open          ntp          NTP v3
+| ntp-info: 
+|_  
+137/udp   open|filtered netbios-ns
+138/udp   open|filtered netbios-dgm
+389/udp   open          ldap         Microsoft Windows Active Directory LDAP (Domain: return.local, Site: Default-First-Site-Name)
+464/udp   open|filtered kpasswd5
+500/udp   open|filtered isakmp
+4500/udp  open|filtered nat-t-ike
+5353/udp  open|filtered zeroconf
+5355/udp  open|filtered llmnr
+59193/udp open          domain       (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD: 
+|     _services
+|     _dns-sd
+|     _udp
+|     local
+|   NBTStat: 
+|_    CKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+59207/udp open          domain       (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD: 
+|     _services
+|     _dns-sd
+|     _udp
+|     local
+|   NBTStat: 
+|_    CKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+59765/udp open          domain       (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD: 
+|     _services
+|     _dns-sd
+|     _udp
+|     local
+|   NBTStat: 
+|_    CKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+59846/udp open          domain       (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD: 
+|     _services
+|     _dns-sd
+|     _udp
+|     local
+|   NBTStat: 
+|_    CKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+60172/udp open          domain       (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD: 
+|     _services
+|     _dns-sd
+|     _udp
+|     local
+|   NBTStat: 
+|_    CKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+60381/udp open          domain       (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD: 
+|     _services
+|     _dns-sd
+|     _udp
+|     local
+|   NBTStat: 
+|_    CKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+60423/udp open          domain       (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD: 
+|     _services
+|     _dns-sd
+|     _udp
+|     local
+|   NBTStat: 
+|_    CKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+61024/udp open          domain       (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD: 
+|     _services
+|     _dns-sd
+|     _udp
+|     local
+|   NBTStat: 
+|_    CKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+61142/udp open          domain       (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD: 
+|     _services
+|     _dns-sd
+|     _udp
+|     local
+|   NBTStat: 
+|_    CKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+61319/udp open          domain       (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD: 
+|     _services
+|     _dns-sd
+|     _udp
+|     local
+|   NBTStat: 
+|_    CKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+61322/udp open          domain       (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD: 
+|     _services
+|     _dns-sd
+|     _udp
+|     local
+|   NBTStat: 
+|_    CKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+61370/udp open          domain       (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD: 
+|     _services
+|     _dns-sd
+|     _udp
+|     local
+|   NBTStat: 
+|_    CKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+61412/udp open          domain       (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD: 
+|     _services
+|     _dns-sd
+|     _udp
+|     local
+|   NBTStat: 
+|_    CKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+61481/udp open          domain       (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD: 
+|     _services
+|     _dns-sd
+|     _udp
+|     local
+|   NBTStat: 
+|_    CKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+61550/udp open          domain       (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD: 
+|     _services
+|     _dns-sd
+|     _udp
+|     local
+|   NBTStat: 
+|_    CKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+61685/udp open          domain       (generic dns response: SERVFAIL)
+| fingerprint-strings: 
+|   DNS-SD: 
+|     _services
+|     _dns-sd
+|     _udp
+|     local
+|   NBTStat: 
+|_    CKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+9 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port59193-UDP:V=7.99%I=7%D=6/13%Time=6A2D6DF3%P=x86_64-pc-linux-gnu%r(N
+SF:BTStat,32,"\x80\xf0\x80\x82\0\x01\0\0\0\0\0\0\x20CKAAAAAAAAAAAAAAAAAAAA
+SF:AAAAAAAAAA\0\0!\0\x01")%r(DNS-SD,2E,"\0\0\x80\x82\0\x01\0\0\0\0\0\0\t_s
+SF:ervices\x07_dns-sd\x04_udp\x05local\0\0\x0c\0\x01");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port59207-UDP:V=7.99%I=7%D=6/13%Time=6A2D6DF3%P=x86_64-pc-linux-gnu%r(N
+SF:BTStat,32,"\x80\xf0\x80\x82\0\x01\0\0\0\0\0\0\x20CKAAAAAAAAAAAAAAAAAAAA
+SF:AAAAAAAAAA\0\0!\0\x01")%r(DNS-SD,2E,"\0\0\x80\x82\0\x01\0\0\0\0\0\0\t_s
+SF:ervices\x07_dns-sd\x04_udp\x05local\0\0\x0c\0\x01");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port59765-UDP:V=7.99%I=7%D=6/13%Time=6A2D6DF3%P=x86_64-pc-linux-gnu%r(N
+SF:BTStat,32,"\x80\xf0\x80\x82\0\x01\0\0\0\0\0\0\x20CKAAAAAAAAAAAAAAAAAAAA
+SF:AAAAAAAAAA\0\0!\0\x01")%r(DNS-SD,2E,"\0\0\x80\x82\0\x01\0\0\0\0\0\0\t_s
+SF:ervices\x07_dns-sd\x04_udp\x05local\0\0\x0c\0\x01");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port59846-UDP:V=7.99%I=7%D=6/13%Time=6A2D6DF3%P=x86_64-pc-linux-gnu%r(N
+SF:BTStat,32,"\x80\xf0\x80\x82\0\x01\0\0\0\0\0\0\x20CKAAAAAAAAAAAAAAAAAAAA
+SF:AAAAAAAAAA\0\0!\0\x01")%r(DNS-SD,2E,"\0\0\x80\x82\0\x01\0\0\0\0\0\0\t_s
+SF:ervices\x07_dns-sd\x04_udp\x05local\0\0\x0c\0\x01");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port60172-UDP:V=7.99%I=7%D=6/13%Time=6A2D6DF3%P=x86_64-pc-linux-gnu%r(N
+SF:BTStat,32,"\x80\xf0\x80\x82\0\x01\0\0\0\0\0\0\x20CKAAAAAAAAAAAAAAAAAAAA
+SF:AAAAAAAAAA\0\0!\0\x01")%r(DNS-SD,2E,"\0\0\x80\x82\0\x01\0\0\0\0\0\0\t_s
+SF:ervices\x07_dns-sd\x04_udp\x05local\0\0\x0c\0\x01");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port60381-UDP:V=7.99%I=7%D=6/13%Time=6A2D6DF3%P=x86_64-pc-linux-gnu%r(N
+SF:BTStat,32,"\x80\xf0\x80\x82\0\x01\0\0\0\0\0\0\x20CKAAAAAAAAAAAAAAAAAAAA
+SF:AAAAAAAAAA\0\0!\0\x01")%r(DNS-SD,2E,"\0\0\x80\x82\0\x01\0\0\0\0\0\0\t_s
+SF:ervices\x07_dns-sd\x04_udp\x05local\0\0\x0c\0\x01");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port60423-UDP:V=7.99%I=7%D=6/13%Time=6A2D6DF3%P=x86_64-pc-linux-gnu%r(N
+SF:BTStat,32,"\x80\xf0\x80\x82\0\x01\0\0\0\0\0\0\x20CKAAAAAAAAAAAAAAAAAAAA
+SF:AAAAAAAAAA\0\0!\0\x01")%r(DNS-SD,2E,"\0\0\x80\x82\0\x01\0\0\0\0\0\0\t_s
+SF:ervices\x07_dns-sd\x04_udp\x05local\0\0\x0c\0\x01");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port61024-UDP:V=7.99%I=7%D=6/13%Time=6A2D6DF3%P=x86_64-pc-linux-gnu%r(N
+SF:BTStat,32,"\x80\xf0\x80\x82\0\x01\0\0\0\0\0\0\x20CKAAAAAAAAAAAAAAAAAAAA
+SF:AAAAAAAAAA\0\0!\0\x01")%r(DNS-SD,2E,"\0\0\x80\x82\0\x01\0\0\0\0\0\0\t_s
+SF:ervices\x07_dns-sd\x04_udp\x05local\0\0\x0c\0\x01");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port61142-UDP:V=7.99%I=7%D=6/13%Time=6A2D6DF3%P=x86_64-pc-linux-gnu%r(N
+SF:BTStat,32,"\x80\xf0\x80\x82\0\x01\0\0\0\0\0\0\x20CKAAAAAAAAAAAAAAAAAAAA
+SF:AAAAAAAAAA\0\0!\0\x01")%r(DNS-SD,2E,"\0\0\x80\x82\0\x01\0\0\0\0\0\0\t_s
+SF:ervices\x07_dns-sd\x04_udp\x05local\0\0\x0c\0\x01");
+Service Info: Host: PRINTER; OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+|_clock-skew: 18m35s
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Jun 13 14:51:41 2026 -- 1 IP address (1 host up) scanned in 1355.94 seconds
